@@ -1,6 +1,6 @@
 # The member of our team and the role in the production of GAME TITLE HERE
 
-## Artist team
+## Artist Team
 ### Jaime Herd
 ### Gemma Maybank 
 
