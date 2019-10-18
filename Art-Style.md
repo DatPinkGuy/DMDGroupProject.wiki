@@ -6,11 +6,6 @@
 ## Orientation
 ## Dimension
 
-# Concept Art
-## Background / Environment
-### textures
-## Player
-## NPC's
 
 
  
