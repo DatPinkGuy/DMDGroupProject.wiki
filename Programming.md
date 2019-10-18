@@ -1,5 +1,5 @@
-Mechanic Ideas
+## Mechanic Ideas
 
-Mechanic Test
+## Mechanic Test
 
-Psuedo code
+## Psuedo code
