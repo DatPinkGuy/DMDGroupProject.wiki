@@ -1,4 +1,5 @@
-## Research
+# Research
+
 ## Cuphead
 ## Don't Starve
 ## Colour scheme
