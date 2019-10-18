@@ -11,4 +11,4 @@ We then brainstormed more ideas with the bootlegging techniques and lateral thin
 We drafted the trello and github documents. and made sure everyone was added into all of the documents.
 
 # Week Four
-This week we organised the Github and the trello. Gemma started the animal research information. 
+Alex organised the branches in Github via GitKraken. Gemma started the animal research information. Dave made the Gantt chart and updated trello. Jaime organised the wiki and uploaded the minutes for week one to four. 
