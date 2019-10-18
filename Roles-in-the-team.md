@@ -1,21 +1,19 @@
 # The member of our team and the role in the production of GAME TITLE HERE
 
-## Aaron Brogden
+## Artist team
+### Jaime Herd
+### Gemma Maybank 
+
+## Engineering / Development Team
+### Junaid Iqbal
+### Aleksandr Ovcinikov
+
+## Design Team
+### Aaron Brodgen 
+### Dave Newman
 
 
-## Jaime Herd
 
-
-## Junaid Iqbal
-
-
-## Gemma Maybank
-
-
-## Dave Newman
-
-
-## Aleksandr Ovcinikov
 
 
 
