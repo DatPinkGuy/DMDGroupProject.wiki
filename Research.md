@@ -1,1 +1,1 @@
-information about different animals that will be in the game 
+Information about different animals that will be in the game 
