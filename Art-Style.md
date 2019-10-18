@@ -1,0 +1,1 @@
+Research into the different are styles that could be influential to the games art style.
