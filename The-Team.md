@@ -2,7 +2,7 @@
 
 ## Artist Team
 ### Jaime Herd - Lead Artist
-EXPLAIN YOUR ROLE
+My role in the team is to research art, as well with coming up with concept art. I will then be the drawing the asset for the game created in semester 2.
 
 ### Gemma Maybank - Sound Design, Artist
 EXPLAIN YOUR ROLE
