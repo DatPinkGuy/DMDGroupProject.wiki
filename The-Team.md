@@ -1,4 +1,4 @@
-# The member of our team and the role in the production of GAME TITLE HERE
+# Meet the Team that made GAME TITLE HERE
 
 ## Artist Team
 ### Jaime Herd - Lead Artist
