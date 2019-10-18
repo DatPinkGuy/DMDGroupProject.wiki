@@ -8,7 +8,7 @@ We then brainstormed more ideas with the bootlegging techniques and lateral thin
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Notebook%20(2)%202.jpg)
 
 # Week Three
-We drafted the trello and github documents. and made sure everyone was added into all of the documents.
+We drafted the trello and github documents. Made sure everyone was added into all of the documents. The groups were verified on Moodle.
 
 # Week Four
 Alex organised the branches in Github via GitKraken. Gemma started the animal research information. Dave made the Gantt chart and updated trello. Jaime organised the wiki and uploaded the minutes for week one to four. 
