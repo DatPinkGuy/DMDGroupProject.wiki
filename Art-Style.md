@@ -1,8 +1,8 @@
 # Research
-
-## Cuphead
-## Don't Starve
-## binding of issac
+## Games
+### Cuphead
+### Don't Starve
+### Binding of issac
 ## Colour scheme
 ## Aspect ratio
 ## Orientation
