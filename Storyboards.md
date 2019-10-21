@@ -1,1 +1,1 @@
-group world, how buttens do, and naratvie of the game?
+group work, how buttons do, and narrative of the game?
