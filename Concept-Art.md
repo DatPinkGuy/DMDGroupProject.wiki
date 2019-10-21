@@ -1,5 +1,5 @@
 
 # Background / Environment
-## textures
+## Textures
 # Player
 # NPC's
