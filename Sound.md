@@ -1,9 +1,9 @@
-# audio design
-## background audio
+#Audio design
+##Background audio
 
-## character audio
+##Character audio
 
-## movement audio
+##Movement audio
 
-## animal audio
+##Animal audio
 
