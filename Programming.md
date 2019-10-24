@@ -1,7 +1,9 @@
-# research / inspiration
-the mario world level selection ?
+# Research / Inspiration
+the Mario world level selection ?
 ## Mechanic Ideas
-
+Completing a level / area rewards currency or a outfit item
+Possible optional questionnaire on a subject animal for reward
+Mini game bosses per area with mechanics based on the animal(s) in the area
 ## Mechanic Test
 
-## Psuedo code
+## Pseudo code
