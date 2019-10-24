@@ -1,1 +1,1 @@
-Bit Much, Jaime.
+Greenwich University | Digital Media Production | COMP 1597
