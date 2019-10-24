@@ -7,8 +7,9 @@ My role in the team is to research art, as well with coming up with concept art.
 ### Gemma Maybank - Sound Design, Artist
 EXPLAIN YOUR ROLE
 ## Engineering / Development Team
-### Junaid Iqbal - Lead Programmer
-EXPLAIN YOUR ROLE
+### Junaid "Jin" Iqbal - Lead Programmer / Developer
+The role of Lead Programmer for the requirements of the artefact requires in depth knowledge of the chosen technologies to be used, the role acts as a bridge between the development teams. This takes the forms of communication for the establishing of the product plan and scheduling (Gantt charts etc.) ensuring the engineering team is managed and meeting the expectation set out by said schedules.
+
 ### Aleksandr Ovcinikov - Lead Engineer/Developer
 EXPLAIN YOUR ROLE
 ## Design Team
