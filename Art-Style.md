@@ -21,33 +21,38 @@ We like the curves and smooth lines that are used in the Binding of Isaac. And t
 
 ### Undertale
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/undertale.jpg)<br/>
+https://undertale.com/about/ <br/>
 The reason that we looked at Undertale was the narrative. They have a pop up with text communicate  with the player and other charters in the game, the player can click though the narrative to read it all after they have finished on a section.
 
 ## Colour scheme
 A selection of colours will be used based on the environment that you are in. There are selected animal to this regions.
-various colour schemes based upon the different regions within the game, which will be broken down below.
+various colour schemes based upon the different regions within the game. These have all been inspired from looking at other zoo maps that use the similar colour schemes in there zoos. Our selected colour schemes can be seen below.
 
-### ARCTIC- white / silver
+### Arctic
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/ICE.jpg)<br/>
+The arctic colour scheme will be white, blue and silver to represented the snowy weather and would be seen in an arctic environment. 
 
-### AFRICA- yellow <br/>
+### Africa
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/AFRAIA.jpg)<br/>
+The Africa colour scheme will be yellow tones, to represent the sandy desert area.
 
-### AMERICA- green<br/>
+### America
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/AMERICA.jpg)<br/>
+For America the colour scheme will be green and brown tones, to represent the jungle and rainforest environment.
 
-### ASIA - orange brown <br/>
+### Asia
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/ASIA.jpg)<br/>
+The Asia colour scheme will be red and browns because a majority of Asian flag have red in.
 
-### AQUARIUM - blue <br/>
+### Aquarium
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/WATER.jpg)<br/>
-
+The aquarium colour scheme will be blue, green and turquoise tones, to represent the water and sea environment
 
 ## Aspect ratio / Dimension
-16:9 and adjustable 
-
+The aspect ratio will be adjustable, this being that not all phone screens and tables are the same size. However the most common aspect ratio is 16:9.
+ 
 ## Orientation
-LANDSCAPE 
+The orientation will be landscape. This being because all current map design are landscape, it allow the whole zoo to fit onto one page. This also means that the information will not have to be squished into a portrait space but rather have the space for there to be space between what is being presented the the user.
 
 ## charter/ mascots
 * blob
