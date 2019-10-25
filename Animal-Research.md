@@ -25,6 +25,12 @@ Savannah ( not the girl from glee) - lions - roarrrrr
 https://www.natgeokids.com/uk/discover/animals/general-animals/10-lion-facts/
 
 jungle iz mazzive- MONKEYS - BANNANAS  
+* Chimpanzees are found in west and Central Africa  
+* Their DNA is 98.5% the same as Humans  
+* Chimpanzees are experts at grooming themselves  
+* Chimpanzees eat up to 200 different kinds of food  
+* Chimpanzees are an endangered species with about 150,000-200,000 left in the wild  
+https://www.natgeokids.com/uk/discover/animals/general-animals/10-chimpanzee-facts/  
 Aquariums- fish - gone fishing  
 
 
