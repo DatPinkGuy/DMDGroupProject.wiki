@@ -1,10 +1,29 @@
 Information about different animals that will be in the game
-
-
-
-oriental - panda - ya mum -   
+oriental - panda - ya mum - 
+* Pandas are omnivores, 99% of their diet is Bamboo  
+* Pandas eat for 12 hours a day up to 12kg of Bamboo  
+* Pandas grow between 1.2m and 1.5m  
+* Pandas weight between 75kg and 135kg  
+* Pandas are born pink and measure around 15cm long  
+https://www.natgeokids.com/uk/discover/animals/general-animals/ten-panda-facts/
+  
 arctic - penguins - pony  
+* Measure to 115cm Tall (the size of an average 6-Year-old)  
+* They live in Antarctica which can drop to -60 degrees.  
+* When surviving the cold temperatures, they huddle together to keep warm  
+* April is when the penguins start breeding and in June the females lay the eggs  
+* Male keeps the egg warm in their pouch/brood.  
+https://www.natgeokids.com/uk/discover/animals/birds/emperor-penguins/
+
 Savannah ( not the girl from glee) - lions - roarrrrr  
+* Baby Lions are called cub, whelp and lionet  
+* Female Lions eat 5kg of meat a day  
+* Male Lions eat 7kg of meat a day  
+* Lions run at speeds of up to 81kmph  
+* Wild Lions live from 12-16 Years  
+* Captive Lions live to 25 Years  
+https://www.natgeokids.com/uk/discover/animals/general-animals/10-lion-facts/
+
 jungle iz mazzive- MONKEYS - BANNANAS  
 Aquariums- fish - gone fishing  
 
