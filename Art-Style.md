@@ -2,7 +2,7 @@
 Below is a selection of areas that we need to look in to before we could start coming up with concept art.
 
 ## Games
-The first influnce that we looked at was other game to help develop pour own art style. We looked at was pre-existing games that we could take inspiration from.
+The first influence that we looked at was other game to help develop pour own art style. We looked at was pre-existing games that we could take inspiration from.
 
 ### Cuphead
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/1151751152_preview_20171003210313_1.jpg)<br/>
@@ -48,13 +48,7 @@ The Asia colour scheme will be red and browns because a majority of Asian flag h
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/WATER.jpg)<br/>
 The aquarium colour scheme will be blue, green and turquoise tones, to represent the water and sea environment
 
-## Aspect ratio / Dimension
-The aspect ratio will be adjustable, this being that not all phone screens and tables are the same size. However the most common aspect ratio is 16:9.
- 
-## Orientation
-The orientation will be landscape. This being because all current map design are landscape, it allow the whole zoo to fit onto one page. This also means that the information will not have to be squished into a portrait space but rather have the space for there to be space between what is being presented the the user.
-
-## charter/ mascots
+## Character/ Mascots
 * blob
 * has outfit changes, that depend on where are in the map / the environment they are in
 
