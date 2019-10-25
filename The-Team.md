@@ -12,7 +12,7 @@ My role in the team is to research the sound and creating some concept sounds to
 The role of Lead Programmer for the requirements of the artefact requires in depth knowledge of the chosen technologies to be used (Unity Engine, Visual Studio etc.), the role acts as a bridge between the development teams. This takes the forms of communication for the establishing of the product plan and scheduling (Gantt charts etc.) and ensuring the engineering team is managed and meeting the expectation set out by said schedules.
 
 ### Aleksandr Ovcinikov - Lead Engineer / Developer
-The role of Lead Engineer for the artefact requires knowledge of chosen technologies and languages (Unity, JetBrains, C#). This role requires overseeing over other developers of the team and their produced work. GitHub knowledge was also required for this role to set up the artefact properly and supervise other team members activity. 
+The role of Lead Engineer for the artefact requires knowledge of chosen technologies and languages (Unity, JetBrains, C#). This role requires overseeing over other programmers / developers of the team and their produced work. GitHub knowledge was also required for this role to set up the artefact properly and supervise other team members activity. 
 ## Design Team
 ### Aaron Brodgen - UI Designer
 EXPLAIN YOUR ROLE
