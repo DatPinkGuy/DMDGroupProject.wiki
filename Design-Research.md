@@ -1,6 +1,6 @@
 # UI
 
-# Aspect ratio / Dimension
+# Aspect Ratio / Dimension
 The aspect ratio will be adjustable, this being that not all phone screens and tables are the same size. However the most common aspect ratio is 16:9.
  
 # Orientation
