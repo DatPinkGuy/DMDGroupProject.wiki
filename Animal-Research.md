@@ -1,5 +1,6 @@
 Information about different animals that will be in the game  
-Asia - Giant Panda - ya mum - Scientific Name (Ailuropoda Melanolueca)
+## Asia -  
+Giant Panda - ya mum - Scientific Name (Ailuropoda Melanolueca)
 * Pandas are omnivores, 99% of their diet is Bamboo  
 * Pandas eat for 12 hours a day up to 12kg of Bamboo  
 * Pandas grow between 1.2m and 1.5m  
@@ -8,7 +9,8 @@ Asia - Giant Panda - ya mum - Scientific Name (Ailuropoda Melanolueca)
 * Conservation Status: Vulnerable    
 https://www.natgeokids.com/uk/discover/animals/general-animals/ten-panda-facts/
   
-Arctic - Emperor Penguins - pony  - Scientific Name (Aptenodytes Forsteri)
+## Arctic -  
+Emperor Penguins - pony  - Scientific Name (Aptenodytes Forsteri)
 * Measure to 115cm Tall (the size of an average 6-Year-old)  
 * They live in Antarctica which can drop to -60 degrees.  
 * When surviving the cold temperatures, they huddle together to keep warm  
@@ -17,7 +19,7 @@ Arctic - Emperor Penguins - pony  - Scientific Name (Aptenodytes Forsteri)
 * Conservation Status: Near Threatened  
 https://www.natgeokids.com/uk/discover/animals/birds/emperor-penguins/
 
-Africa -  
+## Africa -  
 Lions - roarrrrr  - Scientific Name (Panthera Leo)
 * Baby Lions are called cub, whelp and lionet  
 * Female Lions eat 5kg of meat a day  
@@ -36,7 +38,8 @@ https://www.natgeokids.com/uk/discover/animals/general-animals/10-lion-facts/
 * Conservation Status: Endangered  
 https://www.natgeokids.com/uk/discover/animals/general-animals/10-chimpanzee-facts/  
 
-Americas- Common Marmoset - Scientific Name (Callithrix Jacchus)  
+## Americas-  
+Common Marmoset - Scientific Name (Callithrix Jacchus)  
 * Marmosets are adapted to eat tree gum,sap and resin  
 * Marmosets are tiny monkeys with long tails  
 * Their Body length is averaged at 18.5cm for Females and 19cm for Males  
@@ -46,7 +49,8 @@ Americas- Common Marmoset - Scientific Name (Callithrix Jacchus)
 https://www.neprimateconservancy.org/common-marmoset.html  
 
 
-Aquariums- fish - gone fishing  
+## Aquariums-  
+fish - gone fishing  
 
 
 
