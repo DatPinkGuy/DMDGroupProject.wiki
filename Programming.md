@@ -6,7 +6,8 @@
      * Trip to Zoo for Android
      * BattleHand Mobile Game
      * Infinity Blade 3 Mobile Game
-     * Final Fantasy Mobius/ Brave Exvius
+     * Final Fantasy Mobius/ Brave Exvius Mobile Game
+     * Shin Megami Tensai Dx2 Devil Downloader Mobile Game
 
 the Mario/Crash Bandicoot world level selection
 ## Mechanic Ideas
