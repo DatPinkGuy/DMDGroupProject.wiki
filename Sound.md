@@ -18,3 +18,14 @@ Creating audio for the talking animals through impressions and using own mic and
 Moving on a Gravel Path - https://freesound.org/people/mikaelfernstrom/sounds/68687/  
 ## Animal audio
 https://freesound.org/ - Animal Sound Source
+
+### Panda-  
+https://freesound.org/people/nikivanmechelen1/sounds/478396/  
+
+### Lion-  
+https://freesound.org/people/soundbytez/sounds/97380/  
+
+### Howler Monkey-  
+https://freesound.org/people/TRAVELcandies/sounds/423396/  
+
+
