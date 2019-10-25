@@ -6,12 +6,12 @@ https://freesound.org/people/soundbytez/sounds/104427/
 ### America-  
 https://freesound.org/people/soundbytez/sounds/123143/  
 
-
+The America sound is of birds in a jungle as well as listening to a waterfall which would be typical in a south American rain forest which is located around Brazil for the Howler monkeys they would normally be surrounded by this habitat.
 
 ### Africa-  
 https://freesound.org/people/soundbytez/sounds/104482/  
 
-The Africa sound is off bird chirping in the desert which would normally be around that area. The Lions would normally hear these birds on a daily basis out in Africa.
+The Africa sound is of bird chirping in the desert which would normally be around that area. The Lions would normally hear these birds on a daily basis out in Africa.
 
 ### Artic-  
 https://freesound.org/people/alanmckinney/sounds/145230/  
