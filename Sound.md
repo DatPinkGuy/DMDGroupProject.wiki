@@ -15,10 +15,10 @@ https://freesound.org/people/soundbytez/sounds/104482/
 
 The Africa sound is of bird chirping in the desert which would normally be around that area. The Lions would normally hear these birds on a daily basis out in Africa.
 
-### Artic-  
+### Arctic-  
 https://freesound.org/people/alanmckinney/sounds/145230/  
 
-The Artic sound is of the howling cold wind which blows through out the day and night that is experienced by the emperor penguins in the Artic area.
+The Arctic sound is of the howling cold wind which blows through out the day and night that is experienced by the emperor penguins in the Arctic area.
 
 ## Character audio
 Creating audio for the talking animals through impressions and using own mic and resources. Will be creating a script to then record the audio and then add it into the game.  
@@ -37,5 +37,6 @@ https://freesound.org/people/soundbytez/sounds/97380/
 https://freesound.org/people/TRAVELcandies/sounds/423396/  
 
 ### Emperor Penguin-  
-https://freesound.org/people/stormpetrel/sounds/179589/
+https://freesound.org/people/stormpetrel/sounds/179589/  
+This sound is of a Emperor Penguin pack all together in the arctic
 
