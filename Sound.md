@@ -24,17 +24,18 @@ The Arctic sound is of the howling cold wind which blows through out the day and
 Creating audio for the talking animals through impressions and using own mic and resources. Will be creating a script to then record the audio and then add it into the game.  
 ## Movement audio
 Moving on a Gravel Path - https://freesound.org/people/mikaelfernstrom/sounds/68687/  
+This is a sound of a person walking on a gravel path. This sound will be used when the player is walking around the park  
 ## Animal audio
 ### Panda-  
 https://freesound.org/people/nikivanmechelen1/sounds/478396/  
-This is a sound of a Panda park in China with panda noises.
+This is a sound of a Panda park in China with panda noises.This sound will be used when the player is in the Asia Area.  
 ### Lion-  
 https://freesound.org/people/soundbytez/sounds/97380/  
-This is a sound of a African Lion roaring really loud.  
+This is a sound of a African Lion roaring really loud. This sound will be used when the player is in the Africa Area.  
 ### Howler Monkey-  
 https://freesound.org/people/TRAVELcandies/sounds/423396/  
-This sound is of a single Howler Monkey howling really loud.  
+This sound is of a single Howler Monkey howling really loud. This sound will be used when the player is in the America Area.  
 ### Emperor Penguin-  
 https://freesound.org/people/stormpetrel/sounds/179589/  
-This sound is of a Emperor Penguin pack all together in the arctic.
+This sound is of a Emperor Penguin pack all together in the arctic. This sound will be used when the player is in the Arctic Area.  
 
