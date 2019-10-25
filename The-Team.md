@@ -5,7 +5,8 @@
 My role in the team is to research art, as well with coming up with concept art. I will then be the drawing the asset for the game created in semester 2.
 
 ### Gemma Maybank - Sound Design, Artist
-EXPLAIN YOUR ROLE
+My role in the team is to research the sound and creating some concept sounds to which can be used in Semester 2. For Semester 2 I will be creating the voices of the animals that the player interacts with as well as sourcing the animal sounds which will be in the background.
+
 ## Engineering / Development Team
 ### Junaid "Jin" Iqbal - Lead Programmer / Developer
 The role of Lead Programmer for the requirements of the artefact requires in depth knowledge of the chosen technologies to be used (Unity Engine, Visual Studio etc.), the role acts as a bridge between the development teams. This takes the forms of communication for the establishing of the product plan and scheduling (Gantt charts etc.) and ensuring the engineering team is managed and meeting the expectation set out by said schedules.
