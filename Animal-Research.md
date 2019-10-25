@@ -7,12 +7,13 @@ Oriental - Giant Panda - ya mum -
 * Pandas are born pink and measure around 15cm long  
 https://www.natgeokids.com/uk/discover/animals/general-animals/ten-panda-facts/
   
-Arctic - Emperor Penguins - pony  
+Arctic - Emperor Penguins - pony  - Latin name (Aptenodytes Forsteri)
 * Measure to 115cm Tall (the size of an average 6-Year-old)  
 * They live in Antarctica which can drop to -60 degrees.  
 * When surviving the cold temperatures, they huddle together to keep warm  
 * April is when the penguins start breeding and in June the females lay the eggs  
 * Male keeps the egg warm in their pouch/brood.  
+* Conservation Status: Near Threatened
 https://www.natgeokids.com/uk/discover/animals/birds/emperor-penguins/
 
 Savannah ( not the girl from glee) - Lions - roarrrrr  
