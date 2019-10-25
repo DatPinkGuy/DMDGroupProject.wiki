@@ -1,5 +1,5 @@
 # Research / Inspiration
-the Mario/Crash Bandicoot world level selection ?
+the Mario/Crash Bandicoot world level selection
 ## Mechanic Ideas
 Completing a level / area rewards currency or a outfit item <br/>
 Possible optional questionnaire on a subject animal for reward <br/>
