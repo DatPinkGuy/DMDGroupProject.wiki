@@ -2,7 +2,7 @@
 Below is a selection of areas that we need to look in to before we could start coming up with concept art.
 
 ## Games
-The first thing we looked at was pre-existing games that we could take inspiration from.
+The first influnce that we looked at was other game to help develop pour own art style. We looked at was pre-existing games that we could take inspiration from.
 
 ### Cuphead
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/1151751152_preview_20171003210313_1.jpg)<br/>
