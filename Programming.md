@@ -6,4 +6,4 @@ Possible optional questionnaire on a subject animal for reward <br/>
 Mini game bosses per area with mechanics based on the animal(s) in the area <br/>
 ## Mechanic Test
 
-## Pseudo code
+## James bad
