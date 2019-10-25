@@ -1,13 +1,14 @@
 Information about different animals that will be in the game  
-Oriental - Giant Panda - ya mum - 
+Oriental - Giant Panda - ya mum - Scientific Name (Ailuropoda Melanolueca)
 * Pandas are omnivores, 99% of their diet is Bamboo  
 * Pandas eat for 12 hours a day up to 12kg of Bamboo  
 * Pandas grow between 1.2m and 1.5m  
 * Pandas weight between 75kg and 135kg  
 * Pandas are born pink and measure around 15cm long  
+* Conservation Status: Vunerable
 https://www.natgeokids.com/uk/discover/animals/general-animals/ten-panda-facts/
   
-Arctic - Emperor Penguins - pony  - Latin name (Aptenodytes Forsteri)
+Arctic - Emperor Penguins - pony  - Scientific Name (Aptenodytes Forsteri)
 * Measure to 115cm Tall (the size of an average 6-Year-old)  
 * They live in Antarctica which can drop to -60 degrees.  
 * When surviving the cold temperatures, they huddle together to keep warm  
