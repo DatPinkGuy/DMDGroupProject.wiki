@@ -5,6 +5,7 @@
 - Research games with similar mechanics  
      * Trip to Zoo for Android
      * BattleHand Mobile Game
+     * Infinity Blade 3 Mobile Game
 
 the Mario/Crash Bandicoot world level selection
 ## Mechanic Ideas
