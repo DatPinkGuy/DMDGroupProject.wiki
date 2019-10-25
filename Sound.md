@@ -29,14 +29,14 @@ https://freesound.org/ - Animal Sound Source
 
 ### Panda-  
 https://freesound.org/people/nikivanmechelen1/sounds/478396/  
-
+This is a sound of a Panda park in China with panda noises.
 ### Lion-  
 https://freesound.org/people/soundbytez/sounds/97380/  
-
+This is a sound of a African Lion roaring really loud.  
 ### Howler Monkey-  
 https://freesound.org/people/TRAVELcandies/sounds/423396/  
-
+This sound is of a single Howler Monkey howling really loud.  
 ### Emperor Penguin-  
 https://freesound.org/people/stormpetrel/sounds/179589/  
-This sound is of a Emperor Penguin pack all together in the arctic
+This sound is of a Emperor Penguin pack all together in the arctic.
 
