@@ -19,6 +19,9 @@ JUNGLE -
 16:9 and adjustable 
 ## Orientation
 LANDSCAPE 
+## charter/ mascost
+* blob
+* has outfit changes, that depend on where are in the map / the environment they are in
 
 
 
