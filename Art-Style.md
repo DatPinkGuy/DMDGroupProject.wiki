@@ -21,16 +21,16 @@ INSERT IMAGE HERE
 
 ## Colour scheme
 various colour schemes based upon the different regions within the game, which will be broken down below.
-ARCTIC- white / silver
-![image](
-AFRICA- yellow 
-![image](
-AMERICA- green
-![image](
-ASIA - orange brown 
-![image](
-AQUARIUM - blue
-![image](
+### ARCTIC- white / silver
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/ICE.jpg)<br/>
+### AFRICA- yellow <br/>
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/AFRAIA.jpg)<br/>
+### AMERICA- green<br/>
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/AMERICA.jpg)<br/>
+### ASIA - orange brown <br/>
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/ASIA.jpg)<br/>
+### AQUARIUM - blue <br/>
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/WATER.jpg)<br/>
 
 
 ## Aspect ratio / Dimension
