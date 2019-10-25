@@ -12,3 +12,6 @@ We drafted the trello and github documents. Made sure everyone was added into al
 
 # Week Four
 Alex organised the branches in Github via GitKraken. Gemma started the animal research information. Dave made the Gantt chart and updated trello. Jaime organised the wiki and uploaded the minutes for week one to four. 
+
+# Week Five
+Gemma added the 5 fact she found about the different animals and uploaded them to the Git hub animal research page. 
