@@ -16,4 +16,8 @@ the Mario/Crash Bandicoot world level selection
 Completing a level / area rewards currency or a outfit item <br/>
 Possible optional questionnaire on a subject animal for reward <br/>
 Mini game bosses per area with mechanics based on the animal(s) in the area <br/>
+- Mini Boss Mechanics
+     * Tap or hold to fire cannon
+     * 
+     * 
 ## Mechanic Test
