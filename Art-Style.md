@@ -10,13 +10,16 @@ INSERT IMAGE HERE
 ### Binding of Issac
 INSERT IMAGE HERE  
 ## Colour scheme
-INSERT IMAGE HERE  
-## Aspect ratio
-INSERT IMAGE HERE  
+various colour schemes based upon the different regions within the game, which will be broken down below.
+ARTIC-
+DESERTS - 
+JUNGLE -
+
+## Aspect ratio / Dimension
+16:9 and adjustable 
 ## Orientation
-INSERT IMAGE HERE  
-## Dimension
-INSERT IMAGE HERE  
+LANDSCAPE 
+
 
 
  
