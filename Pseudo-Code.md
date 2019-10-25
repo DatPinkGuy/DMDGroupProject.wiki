@@ -1,1 +1,3 @@
-this->textBox->"Yuri Tarded"
+- Outfit Unlock Mechanic  
+UnlockOutfit()
+{//}
