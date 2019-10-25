@@ -25,8 +25,6 @@ Creating audio for the talking animals through impressions and using own mic and
 ## Movement audio
 Moving on a Gravel Path - https://freesound.org/people/mikaelfernstrom/sounds/68687/  
 ## Animal audio
-https://freesound.org/ - Animal Sound Source
-
 ### Panda-  
 https://freesound.org/people/nikivanmechelen1/sounds/478396/  
 This is a sound of a Panda park in China with panda noises.
