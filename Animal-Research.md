@@ -17,20 +17,22 @@ Arctic - Emperor Penguins - pony  - Scientific Name (Aptenodytes Forsteri)
 * Conservation Status: Near Threatened  
 https://www.natgeokids.com/uk/discover/animals/birds/emperor-penguins/
 
-Savannah ( not the girl from glee) - Lions - roarrrrr  
+Savannah ( not the girl from glee) - Lions - roarrrrr  - Scientific Name (Panthera Leo)
 * Baby Lions are called cub, whelp and lionet  
 * Female Lions eat 5kg of meat a day  
 * Male Lions eat 7kg of meat a day  
 * Lions run at speeds of up to 81kmph  
-* Wild Lions live from 12-16 Years   
+* Wild Lions live from 12-16 Years
+* Conservation Status: Vulnerable      
 https://www.natgeokids.com/uk/discover/animals/general-animals/10-lion-facts/
 
-Jungle is massive- Chimpanzee - Bananas
+Jungle is massive- Chimpanzee - Bananas - Scientific Name (Pan Troglodytes)
 * Chimpanzees are found in west and Central Africa  
 * Their DNA is 98.5% the same as Humans  
 * Chimpanzees are experts at grooming themselves  
 * Chimpanzees eat up to 200 different kinds of food  
-* Chimpanzees are an endangered species with about 150,000-200,000 left in the wild  
+* Chimpanzees are an endangered species with about 150,000-200,000 left in the wild
+* Conservation Status: Endangered  
 https://www.natgeokids.com/uk/discover/animals/general-animals/10-chimpanzee-facts/  
 
 Aquariums- fish - gone fishing  
