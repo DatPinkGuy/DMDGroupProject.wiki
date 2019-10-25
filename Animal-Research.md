@@ -20,8 +20,7 @@ Savannah ( not the girl from glee) - lions - roarrrrr
 * Female Lions eat 5kg of meat a day  
 * Male Lions eat 7kg of meat a day  
 * Lions run at speeds of up to 81kmph  
-* Wild Lions live from 12-16 Years  
-* Captive Lions live to 25 Years  
+* Wild Lions live from 12-16 Years   
 https://www.natgeokids.com/uk/discover/animals/general-animals/10-lion-facts/
 
 jungle iz mazzive- MONKEYS - BANNANAS  
