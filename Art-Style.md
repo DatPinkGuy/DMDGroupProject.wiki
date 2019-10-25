@@ -9,10 +9,12 @@ We looked at that level selection for Cuphead, liking they way that the world is
 
 ### Don't Starve
 IMAGE<br/>
+https://store.steampowered.com/app/219740/Dont_Starve/ <br/>
 We like the look of the art style from this game. The way in which is looks as though its been drawn. Its map is also 3D and the player is 2D with different images depending on what direction the charter is facing in. This is simmilar to Cuphead level selection.
 
 ### Binding of Issac
 IMAGE<br/>
+https://store.steampowered.com/app/113200/The_Binding_of_Isaac/ <br/>
 INSERT IMAGE HERE  
 
 ### Undertale
