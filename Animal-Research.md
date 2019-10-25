@@ -31,6 +31,7 @@ jungle iz mazzive- MONKEYS - BANNANAS
 * Chimpanzees eat up to 200 different kinds of food  
 * Chimpanzees are an endangered species with about 150,000-200,000 left in the wild  
 https://www.natgeokids.com/uk/discover/animals/general-animals/10-chimpanzee-facts/  
+
 Aquariums- fish - gone fishing  
 
 
