@@ -1,6 +1,10 @@
 # Research / Inspiration
 - Research and Explain Choice of technologies to be used for artefact  
+     * Unity vs Unreal Engine
+     * Visual Studio vs JetBrains Rider
 - Research games with similar mechanics  
+     * Trip to Zoo for Android
+     * 
 
 the Mario/Crash Bandicoot world level selection
 ## Mechanic Ideas
