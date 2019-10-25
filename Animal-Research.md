@@ -67,7 +67,6 @@ list of requirements for each animal.
 * background/ environment noise for that bio-me    
 * 3 reference images 
 
-https://freesound.org/ - Sound Source 1  
 
 
 
