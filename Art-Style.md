@@ -20,6 +20,7 @@ IMAGE<br/>
 INSERT IMAGE HERE 
 
 ## Colour scheme
+A selection of colours will be used based on the envirmoent that you are in. There are selected animaal to this regions.
 various colour schemes based upon the different regions within the game, which will be broken down below.
 ### ARCTIC- white / silver
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/ICE.jpg)<br/>
