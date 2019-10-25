@@ -48,6 +48,14 @@ Common Marmoset - Scientific Name (Callithrix Jacchus)
 * Conservation Status: Least Concern  
 https://www.neprimateconservancy.org/common-marmoset.html  
 
+Black and Gold Howler - Scientific Name (Alouatta Caraya)
+* Howlers are found in Central South America  
+* Howlers lifespan is between 15 and 20 Years old  
+* Males measure 60-65cm with a 76.2cm tail  
+* Females measure 50cm with the 76.2cm tail  
+* Howlers eat Leaves and some fruits  
+* Conservation Status: Least Concern  
+
 
 ## Aquariums-  
 fish - gone fishing  
