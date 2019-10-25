@@ -21,7 +21,7 @@ https://freesound.org/people/alanmckinney/sounds/145230/
 The Artic sound is of the howling cold wind which blows through out the day and night that is experienced by the emperor penguins in the Artic area.
 
 ## Character audio
-Creating audio for the talking animals through impressions and using own mic and resources
+Creating audio for the talking animals through impressions and using own mic and resources. Will be creating a script to then record the audio and then add it into the game.  
 ## Movement audio
 Moving on a Gravel Path - https://freesound.org/people/mikaelfernstrom/sounds/68687/  
 ## Animal audio
