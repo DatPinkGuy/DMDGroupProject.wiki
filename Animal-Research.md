@@ -1,5 +1,5 @@
 Information about different animals that will be in the game  
-Oriental - Giant Panda - ya mum - Scientific Name (Ailuropoda Melanolueca)
+Asia - Giant Panda - ya mum - Scientific Name (Ailuropoda Melanolueca)
 * Pandas are omnivores, 99% of their diet is Bamboo  
 * Pandas eat for 12 hours a day up to 12kg of Bamboo  
 * Pandas grow between 1.2m and 1.5m  
@@ -17,7 +17,8 @@ Arctic - Emperor Penguins - pony  - Scientific Name (Aptenodytes Forsteri)
 * Conservation Status: Near Threatened  
 https://www.natgeokids.com/uk/discover/animals/birds/emperor-penguins/
 
-Savannah ( not the girl from glee) - Lions - roarrrrr  - Scientific Name (Panthera Leo)
+Africa -  
+Lions - roarrrrr  - Scientific Name (Panthera Leo)
 * Baby Lions are called cub, whelp and lionet  
 * Female Lions eat 5kg of meat a day  
 * Male Lions eat 7kg of meat a day  
@@ -26,7 +27,7 @@ Savannah ( not the girl from glee) - Lions - roarrrrr  - Scientific Name (Panthe
 * Conservation Status: Vulnerable      
 https://www.natgeokids.com/uk/discover/animals/general-animals/10-lion-facts/
 
-Jungle is massive- Chimpanzee - Bananas - Scientific Name (Pan Troglodytes)
+- Chimpanzee - Bananas - Scientific Name (Pan Troglodytes)
 * Chimpanzees are found in west and Central Africa  
 * Their DNA is 98.5% the same as Humans  
 * Chimpanzees are experts at grooming themselves  
@@ -34,6 +35,16 @@ Jungle is massive- Chimpanzee - Bananas - Scientific Name (Pan Troglodytes)
 * Chimpanzees are an endangered species with about 150,000-200,000 left in the wild
 * Conservation Status: Endangered  
 https://www.natgeokids.com/uk/discover/animals/general-animals/10-chimpanzee-facts/  
+
+Americas- Common Marmoset - Scientific Name (Callithrix Jacchus)  
+* Marmosets are adapted to eat tree gum,sap and resin  
+* Marmosets are tiny monkeys with long tails  
+* Their Body length is averaged at 18.5cm for Females and 19cm for Males  
+* The average lifespan of a Marmoset is 12 Years  
+* Marmosets live in groups of 3-15 and have an average of 9  
+* Conservation Status: Least Concern  
+https://www.neprimateconservancy.org/common-marmoset.html  
+
 
 Aquariums- fish - gone fishing  
 
