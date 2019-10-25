@@ -9,6 +9,7 @@
      * Final Fantasy Mobius/ Brave Exvius Mobile Game
      * Shin Megami Tensai Dx2 Devil Downloader Mobile Game
      * Pirate Power Mobile Game
+     * Cookie Clicker
 
 the Mario/Crash Bandicoot world level selection
 ## Mechanic Ideas
