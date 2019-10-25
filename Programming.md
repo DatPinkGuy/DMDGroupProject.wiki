@@ -4,7 +4,7 @@
      * Visual Studio vs JetBrains Rider
 - Research games with similar mechanics  
      * Trip to Zoo for Android
-     * 
+     * BattleHand Mobile Game
 
 the Mario/Crash Bandicoot world level selection
 ## Mechanic Ideas
