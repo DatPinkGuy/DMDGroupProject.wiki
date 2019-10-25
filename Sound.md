@@ -21,7 +21,7 @@ https://freesound.org/people/alanmckinney/sounds/145230/
 The Arctic sound is of the howling cold wind which blows through out the day and night that is experienced by the emperor penguins in the Arctic area.
 
 ## Character audio
-Creating audio for the talking animals through impressions and using own mic and resources. Will be creating a script to then record the audio and then add it into the game.  
+Creating audio for the talking animals through impressions and using own mic and resources. Will be creating a script to then record the audio and then add it into the game. The sounds for this will be used when the player interacts with one of the animals in each of the areas.  
 ## Movement audio
 Moving on a Gravel Path - https://freesound.org/people/mikaelfernstrom/sounds/68687/  
 This is a sound of a person walking on a gravel path. This sound will be used when the player is walking around the park  
