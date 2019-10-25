@@ -5,7 +5,7 @@ Oriental - Giant Panda - ya mum - Scientific Name (Ailuropoda Melanolueca)
 * Pandas grow between 1.2m and 1.5m  
 * Pandas weight between 75kg and 135kg  
 * Pandas are born pink and measure around 15cm long  
-* Conservation Status: Vunerable
+* Conservation Status: Vulnerable    
 https://www.natgeokids.com/uk/discover/animals/general-animals/ten-panda-facts/
   
 Arctic - Emperor Penguins - pony  - Scientific Name (Aptenodytes Forsteri)
@@ -14,7 +14,7 @@ Arctic - Emperor Penguins - pony  - Scientific Name (Aptenodytes Forsteri)
 * When surviving the cold temperatures, they huddle together to keep warm  
 * April is when the penguins start breeding and in June the females lay the eggs  
 * Male keeps the egg warm in their pouch/brood.  
-* Conservation Status: Near Threatened
+* Conservation Status: Near Threatened  
 https://www.natgeokids.com/uk/discover/animals/birds/emperor-penguins/
 
 Savannah ( not the girl from glee) - Lions - roarrrrr  
