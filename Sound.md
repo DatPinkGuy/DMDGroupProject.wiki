@@ -28,4 +28,6 @@ https://freesound.org/people/soundbytez/sounds/97380/
 ### Howler Monkey-  
 https://freesound.org/people/TRAVELcandies/sounds/423396/  
 
+### Emperor Penguin-  
+https://freesound.org/people/stormpetrel/sounds/179589/
 
