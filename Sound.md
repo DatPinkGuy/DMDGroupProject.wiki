@@ -3,6 +3,8 @@
 ### Asia-  
 https://freesound.org/people/soundbytez/sounds/104427/  
 
+The Asia sound is of birds and a waterfall which is common in the rain forest areas of places such as China to which in the audio has the specific birds within that region and what are commonly around the pandas within these rain forests.
+
 ### America-  
 https://freesound.org/people/soundbytez/sounds/123143/  
 
