@@ -1,6 +1,6 @@
 Information about different animals that will be in the game  
 ## Asia -  
-Giant Panda - ya mum - Scientific Name (Ailuropoda Melanolueca)
+Giant Panda - Scientific Name (Ailuropoda Melanolueca)
 * Pandas are omnivores, 99% of their diet is Bamboo  
 * Pandas eat for 12 hours a day up to 12kg of Bamboo  
 * Pandas grow between 1.2m and 1.5m  
@@ -10,7 +10,7 @@ Giant Panda - ya mum - Scientific Name (Ailuropoda Melanolueca)
 https://www.natgeokids.com/uk/discover/animals/general-animals/ten-panda-facts/
   
 ## Arctic -  
-Emperor Penguins - pony  - Scientific Name (Aptenodytes Forsteri)
+Emperor Penguins - Scientific Name (Aptenodytes Forsteri)
 * Measure to 115cm Tall (the size of an average 6-Year-old)  
 * They live in Antarctica which can drop to -60 degrees.  
 * When surviving the cold temperatures, they huddle together to keep warm  
@@ -20,7 +20,7 @@ Emperor Penguins - pony  - Scientific Name (Aptenodytes Forsteri)
 https://www.natgeokids.com/uk/discover/animals/birds/emperor-penguins/
 
 ## Africa -  
-Lions - roarrrrr  - Scientific Name (Panthera Leo)
+Lions - Scientific Name (Panthera Leo)
 * Baby Lions are called cub, whelp and lionet  
 * Female Lions eat 5kg of meat a day  
 * Male Lions eat 7kg of meat a day  
@@ -29,7 +29,7 @@ Lions - roarrrrr  - Scientific Name (Panthera Leo)
 * Conservation Status: Vulnerable      
 https://www.natgeokids.com/uk/discover/animals/general-animals/10-lion-facts/
 
-- Chimpanzee - Bananas - Scientific Name (Pan Troglodytes)
+- Chimpanzee - Scientific Name (Pan Troglodytes)
 * Chimpanzees are found in west and Central Africa  
 * Their DNA is 98.5% the same as Humans  
 * Chimpanzees are experts at grooming themselves  
