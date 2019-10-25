@@ -1,9 +1,20 @@
 # Audio design
 ## Background audio
+### Asia-  
+https://freesound.org/people/soundbytez/sounds/104427/  
+
+### America-  
+https://freesound.org/people/soundbytez/sounds/123143/  
+
+### Africa-  
+https://freesound.org/people/soundbytez/sounds/104482/  
+
+### Artic-  
+https://freesound.org/people/alanmckinney/sounds/145230/  
 
 ## Character audio
-
+Creating audio for the talking animals through impressions and using own mic and resources
 ## Movement audio
 
 ## Animal audio
-
+https://freesound.org/ - Animal Sound Source
