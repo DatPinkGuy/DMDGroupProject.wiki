@@ -6,8 +6,12 @@ https://freesound.org/people/soundbytez/sounds/104427/
 ### America-  
 https://freesound.org/people/soundbytez/sounds/123143/  
 
+
+
 ### Africa-  
 https://freesound.org/people/soundbytez/sounds/104482/  
+
+The Africa sound is off bird chirping in the desert which would normally be around that area. The Lions would normally hear these birds on a daily basis out in Africa.
 
 ### Artic-  
 https://freesound.org/people/alanmckinney/sounds/145230/  
