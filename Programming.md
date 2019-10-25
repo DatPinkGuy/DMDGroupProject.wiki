@@ -6,6 +6,7 @@
      * Trip to Zoo for Android
      * BattleHand Mobile Game
      * Infinity Blade 3 Mobile Game
+     * Final Fantasy Mobius/ Brave Exvius
 
 the Mario/Crash Bandicoot world level selection
 ## Mechanic Ideas
