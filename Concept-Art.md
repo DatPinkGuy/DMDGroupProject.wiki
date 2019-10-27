@@ -1,6 +1,3 @@
-# Background / Environment
-## Textures
-
 # Player
 ## Normal
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1064.JPEG)
@@ -32,4 +29,8 @@ Sketch
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1073.JPEG)
 ## Shark?
 ![image](
+
+# Background / Environment
+## Textures
+
 
