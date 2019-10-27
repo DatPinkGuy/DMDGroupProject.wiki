@@ -1,7 +1,8 @@
 # UI Design 
 
 ## Menu
-![image](https://github.com/DatPinkGuy/DMDGroupProject/commit/e2a564069dec4ef3308cd73ab7f7cf7af1a192bb?short_path=55df6e6#diff-55df6e6863c57b9daf71008e03ef90c3) 
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Storyboard%20for%20zoo.jpg)  
+
 ## Map  
 
 ### Mario level selection  
