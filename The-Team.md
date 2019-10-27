@@ -2,7 +2,7 @@
 
 ## Artist Team
 ### Jaime Herd - Lead Artist
-My role in the team is to research art, as well with coming up with concept art. I will then be the drawing the asset for the game created in semester 2.
+My role in the team is to research art, as well with coming up with concept art. I will be the commutation between art and the designers to know what is wanted of the artist to make the assets look cohesive. In semester 2 i will be drawing the the art assets that are needed.
 
 ### Gemma Maybank - Sound Design, Artist
 My role in the team is to research the sound and creating some concept sounds to which can be used in Semester 2. For Semester 2 I will be creating the voices of the animals that the player interacts with as well as sourcing the animal sounds which will be in the background.
