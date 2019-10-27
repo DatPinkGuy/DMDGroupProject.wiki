@@ -1,5 +1,5 @@
 Information about different animals that will be in the game  
-## Asia -  
+## Asia
 Giant Panda - Scientific Name (Ailuropoda Melanolueca)
 * Pandas are omnivores, 99% of their diet is Bamboo  
 * Pandas eat for 12 hours a day up to 12kg of Bamboo  
@@ -9,7 +9,7 @@ Giant Panda - Scientific Name (Ailuropoda Melanolueca)
 * Conservation Status: Vulnerable    
 https://www.natgeokids.com/uk/discover/animals/general-animals/ten-panda-facts/
   
-## Arctic -  
+## Arctic
 Emperor Penguins - Scientific Name (Aptenodytes Forsteri)
 * Measure to 115cm Tall (the size of an average 6-Year-old)  
 * They live in Antarctica which can drop to -60 degrees.  
@@ -19,7 +19,7 @@ Emperor Penguins - Scientific Name (Aptenodytes Forsteri)
 * Conservation Status: Near Threatened  
 https://www.natgeokids.com/uk/discover/animals/birds/emperor-penguins/
 
-## Africa -  
+## Africa
 Lions - Scientific Name (Panthera Leo)
 * Baby Lions are called cub, whelp and lionet  
 * Female Lions eat 5kg of meat a day  
@@ -29,7 +29,7 @@ Lions - Scientific Name (Panthera Leo)
 * Conservation Status: Vulnerable      
 https://www.natgeokids.com/uk/discover/animals/general-animals/10-lion-facts/
 
-- Chimpanzee - Scientific Name (Pan Troglodytes)
+Chimpanzee - Scientific Name (Pan Troglodytes)
 * Chimpanzees are found in west and Central Africa  
 * Their DNA is 98.5% the same as Humans  
 * Chimpanzees are experts at grooming themselves  
@@ -38,7 +38,7 @@ https://www.natgeokids.com/uk/discover/animals/general-animals/10-lion-facts/
 * Conservation Status: Endangered  
 https://www.natgeokids.com/uk/discover/animals/general-animals/10-chimpanzee-facts/  
 
-## Americas-  
+## Americas
 Common Marmoset - Scientific Name (Callithrix Jacchus)  
 * Marmosets are adapted to eat tree gum,sap and resin  
 * Marmosets are tiny monkeys with long tails  
@@ -57,7 +57,7 @@ Black and Gold Howler - Scientific Name (Alouatta Caraya)
 * Conservation Status: Least Concern  
 
 
-## Aquariums-  
+## Aquariums
 fish - gone fishing  
 
 
