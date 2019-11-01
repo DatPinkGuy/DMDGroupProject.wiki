@@ -1,4 +1,5 @@
 # Player
+JAIME NEEDS TO RE UPLOAD THE PENGUIN LINES IMAGE
 ## Normal
 Sketch
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1064.JPEG)
