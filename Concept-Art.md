@@ -27,6 +27,7 @@ Sketch
 ![image](
 ## Panda
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1073.JPEG)
+![image](https://github.com/DatPinkGuy/DMDGroupProject/tree/wiki-images)
 ## Shark?
 ![image](
 
