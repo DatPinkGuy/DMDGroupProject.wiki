@@ -1,4 +1,8 @@
 # Research
+
+https://www.schemecolor.com/gym-magnet.php
+
+
 Below is a selection of areas that we need to look in to before we could start coming up with concept art.
 
 ## Games
