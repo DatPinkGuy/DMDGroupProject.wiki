@@ -15,3 +15,6 @@ Alex organised the branches in Github via GitKraken. Gemma started the animal re
 
 # Week Five
 Gemma added the 5 fact she found about the different animals and uploaded them to the Git hub animal research page. Dave did UI research as well as starting the story board. Jaime did the art style research.
+
+# Week Six
+Dave started workin on the high-fidelity prototyping. Jaime did the concept requirement specification.
