@@ -14,9 +14,9 @@ Fernstrom, M. (2009). FootstepsGravel. [Online] mikaelfernstrom. Available at: h
 ## Animal Audio  
 
 ## Art Research
-Edmund McMillen, 2011. The Binding of Isaac.
-Klei Entertainment, 2013. Don’t Starve.
-StudioMDHR, 2017. Cuphead.
-Toby Fox, 2015. Undertale.
+Edmund McMillen, 2011. The Binding of Isaac.<br/>
+Klei Entertainment, 2013. Don’t Starve.<br/>
+StudioMDHR, 2017. Cuphead.<br/>
+Toby Fox, 2015. Undertale.<br/>
 
 
