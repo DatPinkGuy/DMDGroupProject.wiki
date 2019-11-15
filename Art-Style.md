@@ -2,16 +2,15 @@
 
 https://www.schemecolor.com/gym-magnet.php
 
-
-Below is a selection of areas that we need to look in to before we could start coming up with concept art.
+Below is a selection of areas in which are worth looking into too before starting to come up with concept art and design aspects for the Big City Zoo.
 
 ## Games
-The first influence that we looked at was other game to help develop pour own art style. We looked at was pre-existing games that we could take inspiration from.
+The first influence that was looked at are other influential games to help develop our own art style. Looking at pre-existing games to take inspiration from before development.
 
 ### Cuphead
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/1151751152_preview_20171003210313_1.jpg)<br/>
-https://steamcommunity.com/sharedfiles/filedetails/?id=1151751152 ?
-We looked at that level selection for Cuphead, liking they way that the world is 3D where the player can walk in all directions, but the player is 2D. And the graphic of the character would switch depending in what way that the player was facing. The game play of Cuphead is different, to the fact that is a 2D scroller game. However we liked the simplistic art style of they game, and this will influence the the background character are drawn.
+https://steamcommunity.com/sharedfiles/filedetails/?id=1151751152 ? <br/>
+Looking at that level selection from Cuphead, the style in which the world is 3D allowing the player to walk in all directions, but then having the player as 2D and ‘flat’ in comparison to the world. The graphic of the character would switch depending on what way the player is facing. The game play of Cuphead is different to the level section, because the gameplay is a 2D scroller game. However, the simplistic art style of the game, will influence the background / environment and the way in which the character will be drawn.
 
 ### Don't Starve
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/ss_3d32a04e77363f3c8179a319de6f90ac1b8b2e0e.600x338.jpg)<br/>
