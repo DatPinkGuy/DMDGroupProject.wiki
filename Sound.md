@@ -37,6 +37,6 @@ This is a sound of an African Lion roaring really loud. This sound will be used 
 https://freesound.org/people/TRAVELcandies/sounds/423396/  
 This sound is of a single Howler Monkey howling really loud. This sound will be used when the player is in the America Area.  
 ### Emperor Penguin
-https://freesound.org/people/stormpetrel/sounds/179589/  
-This sound is of an Emperor Penguin pack all together in the arctic. This sound will be used when the player is in the Arctic Area.  
+https://freesound.org/people/iamaviolin/sounds/463033/  
+This sound is of an Emperor Penguin calling each other. This sound will be used when the player is in the Arctic Area.  
 
