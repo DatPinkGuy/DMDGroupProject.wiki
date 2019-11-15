@@ -51,10 +51,6 @@ The Asia colour scheme will be red and browns because a majority of Asian flag h
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/WATER.jpg)<br/>
 The aquarium colour scheme will be blue, green and turquoise tones, to represent the water and sea environment
 
-## Character/ Mascots
-* blob
-* has outfit changes, that depend on where are in the map / the environment they are in
-
 
 
  
