@@ -1,5 +1,3 @@
-Reference of image and sources that are used in the github need to be add here
-
 # Audio  
 ## Background Audio  
 asian_aviary01. (2010). [Online] San Diego: soundbytez. Available at: https://freesound.org/people/soundbytez/sounds/104427/ [Accessed 25 Oct. 2019].  
@@ -14,4 +12,11 @@ Mckinney, A. (2012). Cold howling wind. [Online] alanmckinney. Available at: htt
 Fernstrom, M. (2009). FootstepsGravel. [Online] mikaelfernstrom. Available at: https://freesound.org/people/mikaelfernstrom/sounds/68687/?page=1#comments [Accessed 25 Oct. 2019].  
 
 ## Animal Audio  
+
+## Art Research
+Edmund McMillen, 2011. The Binding of Isaac.
+Klei Entertainment, 2013. Don’t Starve.
+StudioMDHR, 2017. Cuphead.
+Toby Fox, 2015. Undertale.
+
 
