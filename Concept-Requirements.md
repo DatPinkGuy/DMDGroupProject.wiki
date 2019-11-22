@@ -1,13 +1,13 @@
 # Functional Requirements
 
 ## User function requirements
-![image](https://github.com/DatPinkGuy/DMDGroupProject/commit/257d73ed8e2674e3c088eee1364a1ffeab06abe2)
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/User%20functions%20requirements.jpg)
 
 ## Process requirements
-![image](https://github.com/DatPinkGuy/DMDGroupProject/commit/65c5fbf59f6be80ab6dfa3b2930208b371efd124)
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/project%20requirements.jpg)
 
 ## Security requirements
-![image](https://github.com/DatPinkGuy/DMDGroupProject/commit/29636fedb1b9274fce9906f45300ccc0ff0b5183)
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/security%20requirements.jpg)
 
 ## User interface requirements
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Screenshot%20of%20the%20User%20interface%20requirements.jpg)
@@ -18,10 +18,10 @@
 # Non-Functional Requirements
 
 ## Performance requirements
-![image]()
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/performance%20requirements.jpg)
 
 ## Design constraints
-![image]()
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Design%20constraint%20requirements%20.jpg)
 
 ## Quality attributes
-![image]()
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Quality%20requirements.jpg)
