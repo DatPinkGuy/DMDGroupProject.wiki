@@ -12,9 +12,6 @@
 ## User interface requirements
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Screenshot%20of%20the%20User%20interface%20requirements.jpg)
 
-## External interface requirements
-![image]()
-
 # Non-Functional Requirements
 
 ## Performance requirements
