@@ -58,8 +58,6 @@ Black and Gold Howler - Scientific Name (Alouatta Caraya)
 
 
 ## Aquariums
-fish - gone fishing  
-
 Great White Shark - Scientific Name (Carcharodon carcharias)
 * Found throughout World's Ocean (Mainly Cool ones)
 * Grow to 4.6m Wide
@@ -68,6 +66,7 @@ Great White Shark - Scientific Name (Carcharodon carcharias)
 * The Sharks take their pray by surprise
 * Conservation Status: Vulnerable
 
+[Gemma Maybank]
 
 
 
