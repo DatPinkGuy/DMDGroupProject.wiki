@@ -10,7 +10,7 @@ The line work, needed to be smooth, to help add to the round affect.
 INSERT IMAGE OF LINED MASCOT 
 This is the base for all the charters different looks. They will when wear different outfits depending on what enclosure they have entered.
 
-Lines and Colour
+
 ## Artic 
 ### Sketch 
 For the artic enclosure the character will add on a big puffer jacker with a fur lined hood to show to the user that they area would be cold and the animals that live here live in a colder climate.
@@ -63,25 +63,25 @@ The colours fit the colours from the colour scheme that have been used though-ou
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1068.JPG)
 
 # NPC's
-
+Unlike that mascot, the animal will be all different shapes and sizes, but they will all be based off the real life animal, but over stylised.
 
 ## Penguin
 ### Sketch
-
+The penguin is design not to have feet that the character would walk on, rather it would stick out the bottom of the character and make it look cute and extra round. 
 
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1072.JPEG)<br/>
 ### Lines and Colour
-
+The penguin follows the colour scheme. There are white outlines around the flippers to make them stand out, rather then blend into the black colour of the body.
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1082.JPG)
 
 
 
 ## Lion
 ### Sketch
-
+The loin is design go look like a big cat. This idea was to make it look likeable, rather than scary.
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1081.JPG)<br/>
 ### Lines and Colour
-
+The colours are to make it look like a lion with dimension in the different types of fur. For the loin it will match that colour scheme, this being that the lion is good at camouflaging into the environment. 
 
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1079.JPG)
 
@@ -89,42 +89,41 @@ The colours fit the colours from the colour scheme that have been used though-ou
 
 ## Monkey
 ### Sketch
-
+There were multiple versions drawn for the monkey. The first version looks "scary" and doesn't fit with the other animals that were designed.
 
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1089.JPG)<br/>
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1088.JPG)<br/>
+
 ### Lines and Colour
-
-
+The colours that were added are based off the Black Howler monkey.
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1087.JPG)
 
 
 
 ## Panda
 ### Sketch
-
-
+The panda was designed as though he sitting upright, and his belly is exposed. 
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1073.JPEG)<br/>
+
 ### Lines and Colour
-
-
+The colours are black and white, the colours of a panda. This however means that the panda doesn't follow the environment colour scheme.
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1078.JPG)
 
 
 
 ## Shark
 ### Sketch
-
+There were two option for that the shark could look like, the first version seemed to scary, they second one that was designed is the side on view of the shark. It the only one thats drawn on the side view, however it looks better for the way in with the shark looks.
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1084.JPG)<br/>
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1086.JPG)
-### Lines and Colour
 
+### Lines and Colour
+The colour of the shark is blue, making it more over to the top for the user to tell what its a shark over a fish.
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1083.JPG)<br/>
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/IMG_1085.JPG)
-
-
-
 [Jaime Herd]
+
+
 # Background / Environment
 ## Textures
 
