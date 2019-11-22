@@ -24,3 +24,8 @@ we had skills week, and group tidied up work on github to a "finished" point.
 
 # Week Eight
 Members started their heuristic evaluation.
+
+# Week Nine
+Final touch ups on the wiki. Work on personal reports.
+
+[Jaime Herd]
