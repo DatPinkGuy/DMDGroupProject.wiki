@@ -69,11 +69,6 @@ Great White Shark - Scientific Name (Carcharodon carcharias)
 * Conservation Status: Vulnerable
 
 
-list of requirements for each animal.  
-* 5 facts for each animal 
-* background/ environment noise for that bio-me    
-* 3 reference images 
-
 
 
 
