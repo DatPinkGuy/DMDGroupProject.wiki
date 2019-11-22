@@ -60,6 +60,13 @@ Black and Gold Howler - Scientific Name (Alouatta Caraya)
 ## Aquariums
 fish - gone fishing  
 
+Great White Shark - Scientific Name (Carcharodon carcharias)
+* Found throughout World's Ocean (Mainly Cool ones)
+* Grow to 4.6m Wide
+* Go through the water at 60mph +
+* The Sharks have around 300 Sharp triangle teeth
+* The Sharks take their pray by surprise
+* Conservation Status: Vulnerable
 
 
 list of requirements for each animal.  
