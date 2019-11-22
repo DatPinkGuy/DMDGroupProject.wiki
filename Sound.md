@@ -39,4 +39,5 @@ This sound is of a single Howler Monkey howling really loud. This sound will be 
 ### Emperor Penguin
 https://freesound.org/people/iamaviolin/sounds/463033/  
 This sound is of an Emperor Penguin calling each other. This sound will be used when the player is in the Arctic Area.  
-
+</br>
+[Gemma Maybank]
