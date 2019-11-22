@@ -1,5 +1,19 @@
 # UI
 
+# Zoo Research
+
+Americas
+ https://www.aza.org/becoming-accredited 
+Some of the zoo’s that where looked at for research on the layout of the habitats and environment for the animals are an accredited zoo by the association of zoos and aquariums (AZA), the AZA regulate zoo’s and aquariums in America, that use an extensive process that takes many months of processing and checks that are done by industry experts in each field. The main reason I wanted to use the AZA as a base standard to find different zoo maps was that some of the areas that the AZA check before they give an accreditation to a zoo is the living environments of the animals and the guest services, both of these are items that will need to be considered when we look at the layout of our zoo map.
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/audubonnatureinstitute%20zoo%20map.jpg)https://audubonnatureinstitute.org/zoo-exhibits/zoo-map </br>
+
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Bronx%20zoo%20map.jpg) https://bronxzoo.com/map </br>
+
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/cincinnatizoo%20map.jpg) http://cincinnatizoo.org/plan-your-visit/hours-directions/#zoomap </br>
+
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Omaha's%20Henry%20Doorly%20Zoo.jpg)https://www.pinterest.com/pin/80079699602509440/ </br>
+
+
 # Aspect Ratio / Dimension
 The aspect ratio will be adjustable, this being that not all phone screens and tables are the same size. However the most common aspect ratio is 16:9.
  
