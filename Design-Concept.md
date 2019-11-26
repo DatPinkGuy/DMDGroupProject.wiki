@@ -1,13 +1,19 @@
 # UI Design 
 
 ## Logo
-![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/city%20zoo%20logo%20design%20merged%201.jpg)   
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/city%20zoo%20logo%20design%20merged%201.jpg) 
+
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Logo%20design%201.jpg) [Dave Newman]<br/>
+This is one of the draft images for the logo for the zoo. The use of the bright colours is to attract the target audiences attention when looking at the zoo app on their phones.[Dave Newman]
 ## Menu
- ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/zoo%20map%20design.jpg)  
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/zoo%20map%20design.jpg)  
 
 
-## Biomes  
-Whilst in the biomes to help the user to know where the text on screen is coming from, the animal that is interacting with the user will have a subtle shaking movement to help the user to focus.  
+## Map and Biomes  
+The map will be split into the different biomes that are featured at the zoo and will utilise the different colour schemes of each biome to make them clearly different and stand out from each other.
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Initial%20Map%20Design.jpg)[Dave Newman]
+
+Whilst in the biomes to help the user to know where the text on screen is coming from, the animal that is interacting with the user will have a subtle shaking movement to help the user to focus.[Dave Newman]  
   
 
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/tiger%20den%20designe.jpg)
