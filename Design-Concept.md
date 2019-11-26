@@ -12,7 +12,8 @@ Whilst in the biomes to help the user to know where the text on screen is coming
 
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/tiger%20den%20designe.jpg)
 
-### Mario level selection  
+### Main map
+the main map of the zoo will use a system seen in games like super Mario bros.(add reference) and crash bandicoot(add reference).This type of interaction with the user will be easily identifiable thanks to the Principal of affordance. The icon for the player to press will be a large red button, giving the user an icon that stands out from the background environments and is obvious to press. To add to the idea of using the buttons, each one will flash until the user has selected it. Once selected the icon will no longer flash, to show the user that they have already selected that one before. [Dave Newman]
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/zoo%20map%20design%202.jpg)
 
 ## Low fidelity prototype  
