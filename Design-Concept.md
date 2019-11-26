@@ -5,11 +5,23 @@
 ## Menu
  ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/zoo%20map%20design.jpg)  
 
+
+## Biomes  
+Whilst in the biomes to help the user to know where the text on screen is coming from, the animal that is interacting with the user will have a subtle shaking movement to help the user to focus.  
+  
+
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/tiger%20den%20designe.jpg)
+
+### Mario level selection  
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/zoo%20map%20design%202.jpg)
+
 ## Low fidelity prototype  
-The storyboard below shows how the user will interact with the main map and then transition to the different biomes. These interactions are based on being able to access a lot of information without bombarding the user with a screen of information as our target audience is a younger demographic with an age range of around 13+, they would easily become bored.....(add reference from NIELSON ). To avoid an overload of information we are going to implement a system where upon entering the biome the user is greeted by an animal from that biome and this will become there source of information. The button at the bottom of the screen will allow the user to read through the information on screen at their own pace and not have to rush through facts about different animals, as they can use the button to receive new facts.
-![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Storyboard%20for%20zoo.jpg)  
+The storyboard below shows how the user will interact with the main map and then transition to the different biomes. These interactions are based on being able to access a lot of information without bombarding the user with a screen of information as our target audience is a younger demographic with an age range of around 13+, they would easily become bored.....(add reference from NIELSON ). To avoid an overload of information we are going to implement a system where upon entering the biome the user is greeted by an animal from that biome and this will become there source of information. The button at the bottom of the screen will allow the user to read through the information on screen at their own pace and not have to rush through facts about different animals, as they can use the button to receive new facts.[Dave Newman]<br/>
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Storyboard%20for%20zoo.jpg)[Dave Newman]<br/> 
+
 
 ## High- Fidelity prototype
+The prototype was made to show how the user would interact with the app and navigate around the different screens. The first image shows a breakdown of all of the interactions paths available to the user. The rest of the images show the final prototype for the environments including the full colour palette, position of the mascot and overall appearance of the different biomes.[Dave Newman]<br/>
 ### Title screen 
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/title%20sceen.jpg)   
 
@@ -29,17 +41,5 @@ The storyboard below shows how the user will interact with the main map and then
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Artic.jpg) 
 
 ### Aquarium
-![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Aquarium.jpg) 
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Aquarium.jpg) [Dave Newman]<br/>
   
-## Biomes  
-Whilst in the biomes to help the user to know where the text on screen is coming from, the animal that is interacting with the user will have a subtle shaking movement to help the user to focus.  
-  
-
-![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/tiger%20den%20designe.jpg)
-
-### Mario level selection  
-
-
-
-![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/zoo%20map%20design%202.jpg)
-
