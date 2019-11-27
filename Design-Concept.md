@@ -30,7 +30,7 @@ The storyboard below shows how the user will interact with the main map and then
 ## High- Fidelity prototype
 The prototype was made to show how the user would interact with the app and navigate around the different screens. The first image shows a breakdown of all of the interactions paths available to the user. The rest of the images show the final prototype for the environments including the full colour palette, position of the mascot and overall appearance of the different biomes.[Dave Newman]<br/>
 ### Interactions
-![image] (https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/High%20fidelity%20prototype%20interactions%20.jpg)[Dave Newman]<br/>
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/High%20fidelity%20prototype%20interactions%20.jpg)[Dave Newman]<br/>
 
 ### Title screen 
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/title%20sceen.jpg)   
