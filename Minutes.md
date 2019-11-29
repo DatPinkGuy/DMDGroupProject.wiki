@@ -17,10 +17,10 @@ Alex organised the branches in Github via GitKraken. Gemma started the animal re
 Gemma added the 5 fact she found about the different animals and uploaded them to the Git hub animal research page. Dave did UI research as well as starting the story board. Jaime did the art style research.
 
 # Week Six
-Dave started working on the high-fidelity prototyping. Jaime did the concept requirement specification. Alex did a nav mesh pro-type. Jin and Gemma worked on pseudo code.
+Dave started working on the high-fidelity prototyping. Jaime did the concept requirement specification. Alex did a NavMesh and Level Loading prototype. Jin and Gemma worked on pseudo code.
 
 # Week Seven
-we had skills week, and group tidied up work on github to a "finished" point.
+We had skills week, and group tidied up work on github to a "finished" point.
 
 # Week Eight
 Members started their heuristic evaluation.
