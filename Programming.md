@@ -24,7 +24,11 @@ Mini game bosses per area with mechanics based on the animal(s) in the area <br/
 NavMesh prototypes
 - Prototype #1
 The first prototype of NavMesh movement was created to look like 2D environment. The image of prototype has player, nodes and walking area. The player is marked with green colour and nodes are marked with red. The player is only able to move to nodes, and only moves when a node is pressed on.
+[Aleksandr Ovcinikov]
 ![](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/LowFidelity2.jpg)
+[Aleksandr Ovcinikov]
 - Prototype #2
 Second prototype combines NavMesh movement with Level Loading and make to look like 3D environment. This prototype has player marked with white colour, walkable area with green and nodes with red. Upon pressing and reaching a node, player has to stay on the node for a certain amount of time to load a new scene (level loading).
+[Aleksandr Ovcinikov]
 ![](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/HighFidelity2.jpg)
+[Aleksandr Ovcinikov]
