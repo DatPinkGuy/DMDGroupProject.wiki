@@ -53,6 +53,6 @@ The prototype was made to show how the user would interact with the app and navi
 ### Aquarium
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Aquarium.jpg) [Dave Newman]<br/>
 
-##Dialogue
+## Dialogue
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Dialogue%20on%20screen.jpg)
   
