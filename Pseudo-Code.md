@@ -23,7 +23,7 @@ Add + 1 point to their score
 If the player answers question incorrectly  
 Don’t add any points to the score  
 
-### Unlock able Outfits
+### Unlockable Outfits
 
 If player has _ points  
 Player can unlock an outfit  
