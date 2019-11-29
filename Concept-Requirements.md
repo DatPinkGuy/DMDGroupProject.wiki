@@ -1,7 +1,7 @@
 # Functional Requirements
 
 ## User function requirements
-![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/User%20functions%20requirements.jpg)
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/User%20functions%20requirements%20adjustments%20made.jpg)
 
 ## Process requirements
 ![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/project%20requirements.jpg)
