@@ -1,1 +1,0 @@
-the words that will be on the animal diolgue
