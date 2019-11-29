@@ -1,9 +1,4 @@
-Welcome to the DMDGroupProject wiki!
-you also need this link in your personal work  
-https://github.com/DatPinkGuy/DMDGroupProject/wiki
-
-
-
-
+Welcome to the Big City Zoo wiki
+![image](https://github.com/DatPinkGuy/DMDGroupProject/blob/wiki-images/Logo%20design%201.jpg)
 
 
