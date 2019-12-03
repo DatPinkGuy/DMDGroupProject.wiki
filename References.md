@@ -19,4 +19,12 @@ Klei Entertainment, 2013. Don’t Starve.<br/>
 StudioMDHR, 2017. Cuphead.<br/>
 Toby Fox, 2015. Undertale.<br/>
 
+## User Interface References
+Horton, W. K., (1990) Designing and writing online documentation: help files to hypertext, Wiley.
+
+Bernard, M. L., Fernandez, M., Hull, S. and Chaparro, B. S. (2003) The Effects of Line Length on Children and Adults’ Perceived and Actual Online Reading Performance, Proceedings of the Human Factors and Ergonomics Society Annual Meeting, 47(11), pp. 1375–1379, [online] Available at: https://www.researchgate.net/publication/275455585 (Accessed 29 November 2019).
+
+Gregory, M. and Poulton, E. C. (1970) Even versus uneven right-hand margins and the rate of comprehension in reading, Ergonomics, 13(4), pp. 427–434.
+
+Duchnicky, R. L. and Kolers, P. A. (1983) Readability of text scrolled on visual display terminals as a function of window size, Human Factors, 25(6), pp. 683–692.
 
