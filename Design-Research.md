@@ -3,11 +3,11 @@ User Interface - </br>
 TALK ABOUT USER INTERACTION MODES (INSTRUCTING AND EXPLORING/ BROWSING), SKEUDOMORPHISM AND INTERFACE METAPHORS, PRINCIPLES OF AFFORDANCE AND MAPPING, HAVING POSSIBLE TESTS WITH USERS OF A TARGET AUDIENCE TO SEE HOW THEY INTERACT WITH THE PRODUCT. KEEP USER CENTERED DESIGN IN MIND CONTINUOUSLY  
 
 # Typography Research 
-Horton (1990) points out that longer line lengths are more tiring to read and recommends limiting line lengths to around 40 to 60 CPL. 
+Horton (1990) points out that longer line lengths are more tiring to read and recommends limiting line lengths to around 40 to 60 CPL. [Dave Newman]
 
-Gregory and Poulton (1970) maintain that people with poor reading ability performed better when the line length was approximately seven words. This suggests that young readers who have not mastered online reading, as well as readers who have vision deficits, may benefit the most from narrower line lengths.
+Gregory and Poulton (1970) maintain that people with poor reading ability performed better when the line length was approximately seven words. This suggests that young readers who have not mastered online reading, as well as readers who have vision deficits, may benefit the most from narrower line lengths.[Dave Newman]
 
-Duchnicky and Kolers(1983) – found that screens with scrolling text displays where read faster when the text was across the full width of the screen and two-thirds-width of the screen when compared to screen widths of one-third. The amount of characters per line was quicker to read when set to 80 over 40 characters per line.
+Duchnicky and Kolers(1983) – found that screens with scrolling text displays where read faster when the text was across the full width of the screen and two-thirds-width of the screen when compared to screen widths of one-third. The amount of characters per line was quicker to read when set to 80 over 40 characters per line.[Dave Newman]
 
 From the research the ideal outcome would be a dialogue box that takes up around two-thirds the size of the screen width and maintains a consistent line length of around 60 characters or approximately seven words.[Dave Newman]
 
