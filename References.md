@@ -28,3 +28,4 @@ Gregory, M. and Poulton, E. C. (1970) Even versus uneven right-hand margins and 
 
 Duchnicky, R. L. and Kolers, P. A. (1983) Readability of text scrolled on visual display terminals as a function of window size, Human Factors, 25(6), pp. 683–692.
 
+## Programming References
