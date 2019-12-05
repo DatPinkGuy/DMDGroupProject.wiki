@@ -1,7 +1,7 @@
-# Meet the Team that made GAME TITLE HERE
+# Meet the Team that made the Big City Zoo app
 
 ## Artist Team
-### Jaime Herd - Lead Artist / Head of GitHub Wiki
+### Jaime Herd - Lead Artist / Concept Artist / Asset Artist / Head of GitHub Wiki
 My role in the team is to research art, as well with coming up with concept art. I will be the commutation between art and the designers to know what is wanted of the artist to make the assets look cohesive. I will also be in charge of the Github wiki and writing up the minutes weekly. In semester 2 I will be drawing the the art assets that are needed.
 
 ### Gemma Maybank - Sound Design / Supporting Artist / Researcher
