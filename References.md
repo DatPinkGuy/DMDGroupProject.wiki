@@ -31,7 +31,7 @@ Duchnicky, R. L. and Kolers, P. A. (1983) Readability of text scrolled on visual
 ## Programming References
 AnotherPlaceProd, 2016. BattleHand, San Francisco, CA: Google Commerce Ltd.
 
-Geig, M., 2013. Why You Should Be Using the Unity Game Engine. [Online] Available at: http://www.informit.com/articles/article.aspx?p=2031153[Accessed 14 10 2019].
+Geig, M., 2013. Why You Should Be Using the Unity Game Engine. [Online] Available at: http://www.informit.com/articles/article.aspx?p=2031153 [Accessed 14 10 2019].
 
 kidsgameprojects, 2018. Trip to the Zoo, Poland, Poznań: Google Play Store.
 
