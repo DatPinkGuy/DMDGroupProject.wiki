@@ -29,3 +29,10 @@ Gregory, M. and Poulton, E. C. (1970) Even versus uneven right-hand margins and 
 Duchnicky, R. L. and Kolers, P. A. (1983) Readability of text scrolled on visual display terminals as a function of window size, Human Factors, 25(6), pp. 683–692.
 
 ## Programming References
+AnotherPlaceProd, 2016. BattleHand, San Francisco, CA: Google Commerce Ltd.
+
+Geig, M., 2013. Why You Should Be Using the Unity Game Engine. [Online] Available at: http://www.informit.com/articles/article.aspx?p=2031153[Accessed 14 10 2019].
+
+kidsgameprojects, 2018. Trip to the Zoo, Poland, Poznań: Google Play Store.
+
+Square Enix, 2015. MOBIUS FINAL FANTASY™, Japan: Square Enix.
