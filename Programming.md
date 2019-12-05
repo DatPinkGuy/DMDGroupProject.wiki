@@ -1,15 +1,18 @@
 # Research / Inspiration
 - Research and Explain Choice of technologies to be used for artefact  
      * Unity vs Unreal Engine
-     * Visual Studio vs JetBrains Rider
+The choice for using Unity Engine over Unreal or other such game engines was the required time it took to learn the user interface, the development team is already comfortable, effective and efficient with using unity, so it was picked over the others. Unity also has its easy to use implementation to use the project on various platforms. (Geig, 2013)
 - Research games with similar mechanics  
-     * Trip to Zoo for Android
-     * BattleHand Mobile Game
-     * Infinity Blade 3 Mobile Game
-     * Final Fantasy Mobius/ Brave Exvius Mobile Game
-     * Shin Megami Tensai Dx2 Devil Downloader Mobile Game
-     * Pirate Power Mobile Game
-     * Cookie Clicker
+
+     * Trip to the Zoo for Android
+Trip to the Zoo was considered for its game mechanics, this application is solely focused on gameplay and does not relate to any real-world zoos, it is also for the ages of 3 till 5 which is too young for the audience selected for the artefact. The simple interaction is the inspiration for the artefact’s biomes, the scenes are small and do not contain massive amount of assets which is easier to manage as the artefact itself will have multiple biomes for the user to experience all of which are based around the zoo itself. the user interface is minimalistic which is not applicable to the artefact as the user interface is deemed to be important for the general navigation of the application and ease of use for the user. (kidsgameprojects, 2018)
+
+     * Battle Hand Mobile Game
+The user interface for Battle Hand is simple, flashy and easy to read, this UI is a perfect comparison to what is required for the artefact. there are several elements however they are not cluttered on the screen, this game has a content rating of PEGI 7 and mild violence, this is close to the target audience for the artefact. (AnotherPlaceProd, 2016)
+
+     * Mobius Final Fantasy 
+The map system from Mobius Final Fantasy is exactly what was imagined for the artefact, upon observation it is a node-based system required the user to click on a node to travel to the location, this node then loads a scene which is exactly the way the artefact is to proceed in level loading. (Square Enix, 2015)
+
 
 ## Mechanic Ideas
 Completing a level / area rewards currency or a outfit item <br/>
