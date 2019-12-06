@@ -6,7 +6,7 @@
 </div>
 
 ## Artefact Summary
-Our artefact be a zoo companion application for phones and tablets, with the intention of providing information to a younger target audience and keeping them entertained, whilst learning in a fun and innovative way.
+Our artefact will be a zoo companion application for phones and tablets, with the intention of providing information to a younger target audience and keeping them entertained, whilst learning in a fun and innovative way.
 
 ### Key
 1. Research
