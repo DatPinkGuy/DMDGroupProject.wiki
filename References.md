@@ -12,6 +12,13 @@ Mckinney, A. (2012). Cold howling wind. [Online] alanmckinney. Available at: htt
 Fernstrom, M. (2009). FootstepsGravel. [Online] mikaelfernstrom. Available at: https://freesound.org/people/mikaelfernstrom/sounds/68687/?page=1#comments [Accessed 25 Oct. 2019].  
 
 ## Animal Audio 
+China Chengdu Panda park birds and peacocks. (2019). [Online] nikivanmechelen1. Available at: https://freesound.org/people/nikivanmechelen1/sounds/478396/ [Accessed 1 Nov. 2019].  
+
+African Lion. (2010). [online] soundbytez. Available at: https://freesound.org/people/soundbytez/sounds/97380/ [Accessed 1 Nov. 2019].  
+
+Howler Monkey - single, close, Costa Rica. (2018). [Online] TRAVELcandies. Available at: https://freesound.org/people/TRAVELcandies/sounds/423396/ [Accessed 1 Nov. 2019].  
+
+Penguin Calls & Noises. (2019). [Online] iamaviolin. Available at: https://freesound.org/people/iamaviolin/sounds/463033/ [Accessed 1 Nov. 2019].
 
 ## Animal Research
  National Geographic Kids. (n.d.). 10 facts about pandas! | National Geographic Kids. [online] Available at: https://www.natgeokids.com/uk/discover/animals/general-animals/ten-panda-facts/ [Accessed 8 Nov. 2019].  
