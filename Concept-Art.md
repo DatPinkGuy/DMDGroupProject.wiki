@@ -128,19 +128,19 @@ The colour of the shark is blue, making it more over to the top for the user to 
 The Main Sketches for the Environment both on Paper as well as Digitally
 ## Americas
 Paper Image No colour or lining
-![IMG-0003](https://user-images.githubusercontent.com/55879696/70277457-58ce0f80-17aa-11ea-9c5b-3ec5110e5392.jpg)[Gemma Maybank]  
+![IMG-0003](https://user-images.githubusercontent.com/55879696/70318644-66ba7980-1818-11ea-8137-a27a0eb4f5c5.jpg)[Gemma Maybank]  
 Digitalised Image with colour and lining
 ## Arctic
 Paper Image No colour or lining
-![IMG-0004](https://user-images.githubusercontent.com/55879696/70277584-93d04300-17aa-11ea-93dc-7dc28b73885b.jpg)[Gemma Maybank]  
+![IMG-0004](https://user-images.githubusercontent.com/55879696/70318686-86ea3880-1818-11ea-89d7-6b40e0211eb1.jpg)[Gemma Maybank]  
 Digitalised Image with colour and lining
 ## Africa
 Paper Image No colour or lining
-![IMG-0005](https://user-images.githubusercontent.com/55879696/70277616-a480b900-17aa-11ea-9dfb-620d28f175bd.jpg)[Gemma Maybank]  
+![IMG-0005](https://user-images.githubusercontent.com/55879696/70318703-94072780-1818-11ea-9d83-ae213cea29e6.jpg)[Gemma Maybank]  
 Digitalised Image with colour and lining
 ## Asia
 Paper Image No colour or lining
-![IMG-0006](https://user-images.githubusercontent.com/55879696/70277647-b06c7b00-17aa-11ea-8d2e-a007caa9932d.jpg)[Gemma Maybank]  
+![IMG-0006](https://user-images.githubusercontent.com/55879696/70318739-a8e3bb00-1818-11ea-83d1-d52b81875557.jpg)[Gemma Maybank]  
 Digitalised Image with colour and lining
 ## Textures
 
