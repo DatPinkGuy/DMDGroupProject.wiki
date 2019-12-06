@@ -20,7 +20,7 @@ Fernstrom, M. (2009). FootstepsGravel. [Online] mikaelfernstrom. Available at: h
  National Geographic Kids. (n.d.). Chimpanzee facts for kids | National Geographic Kids. [online] Available at: https://www.natgeokids.com/uk/discover/animals/general-animals/10-chimpanzee-facts/ [Accessed 8 Nov. 2019].  
 Downey, K. (2017). Common Marmoset. [online] New England Primate Conservancy. Available at: https://www.neprimateconservancy.org/common-marmoset.html [Accessed 8 Nov. 2019].  
 Covert, T. (2019). Black-and-Gold Howler. [online] New England Primate Conservancy. Available at: https://www.neprimateconservancy.org/black-and-gold-howler.html [Accessed 8 Nov. 2019].
- National Geographic Kids. (n.d.). 10 facts about great white sharks | National Geographic Kids. [online] Available at: https://www.natgeokids.com/uk/discover/animals/sea-life/great-white-sharks/ [Accessed 8 Nov. 2019].  
+ National Geographic Kids. (n.d.). 10 facts about great white sharks | National Geographic Kids. [online] Available at: https://www.natgeokids.com/uk/discover/animals/sea-life/great-white-sharks/ [Accessed 15 Nov. 2019].  
 
 ## Art Research
 Edmund McMillen, 2011. The Binding of Isaac.<br/>
