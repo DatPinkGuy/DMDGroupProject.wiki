@@ -22,11 +22,17 @@ Penguin Calls & Noises. (2019). [Online] iamaviolin. Available at: https://frees
 
 ## Animal Research
  National Geographic Kids. (n.d.). 10 facts about pandas! | National Geographic Kids. [online] Available at: https://www.natgeokids.com/uk/discover/animals/general-animals/ten-panda-facts/ [Accessed 8 Nov. 2019].  
+
  National Geographic Kids. (n.d.). 10 facts about emperor penguins | National Geographic Kids. [online] Available at: https://www.natgeokids.com/uk/discover/animals/birds/emperor-penguins/ [Accessed 8 Nov. 2019].  
+
  National Geographic Kids. (n.d.). 10 Roarsome Lion facts! | National Geographic Kids. [online] Available at: https://www.natgeokids.com/uk/discover/animals/general-animals/10-lion-facts/ [Accessed 8 Nov. 2019].  
+
  National Geographic Kids. (n.d.). Chimpanzee facts for kids | National Geographic Kids. [online] Available at: https://www.natgeokids.com/uk/discover/animals/general-animals/10-chimpanzee-facts/ [Accessed 8 Nov. 2019].  
+
 Downey, K. (2017). Common Marmoset. [online] New England Primate Conservancy. Available at: https://www.neprimateconservancy.org/common-marmoset.html [Accessed 8 Nov. 2019].  
-Covert, T. (2019). Black-and-Gold Howler. [online] New England Primate Conservancy. Available at: https://www.neprimateconservancy.org/black-and-gold-howler.html [Accessed 8 Nov. 2019].
+
+Covert, T. (2019). Black-and-Gold Howler. [online] New England Primate Conservancy. Available at: https://www.neprimateconservancy.org/black-and-gold-howler.html [Accessed 8 Nov. 2019].  
+
  National Geographic Kids. (n.d.). 10 facts about great white sharks | National Geographic Kids. [online] Available at: https://www.natgeokids.com/uk/discover/animals/sea-life/great-white-sharks/ [Accessed 15 Nov. 2019].  
 
 ## Art Research
