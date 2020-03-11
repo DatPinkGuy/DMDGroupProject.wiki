@@ -15,6 +15,6 @@ Our artefact will be a zoo companion application for phones and tablets, with th
 4. References
 5. Scrums
 6. Beta
-7. 
+7. User testing
 
 
